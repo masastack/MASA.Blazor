@@ -7,7 +7,7 @@
             <MOverlay ZIndex="@ZIndex"
                       Absolute="@(!Fixed)"
                       Value="@ShowOverlay"
-                      Opacity="@_overlayOpacity"
+                      Opacity="@(_isDragging ? _overlayOpacity :  ComputedOverlayOpacity)"
                       ScrimStyle="@_overlayScrimStyle"
                       Color="@OverlayColor"
                       @ref="Overlay">
@@ -46,7 +46,7 @@
     {
         <MImage Src="@Src"
                 Height="@("100%")"
-                Width="@("100%")"/>
+                Width="@("100%")" />
     };
 
     private RenderFragment GenBackground() => __builder =>
