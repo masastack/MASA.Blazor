@@ -13,7 +13,7 @@ export function registerExtraEvents() {
   registerExtraMouseEvent("exmouseenter", "mouseenter");
   registerExtraMouseEvent("exmousemove", "mousemove");
   registerExtraTouchEvent("extouchstart", "touchstart");
-  registerEvent("transitionend", "transitionend");
+  registerEvent("masatransitionend", "transitionend");
   registerExtraDropEvent("exdrop", "drop");
   registerAuxclickEvent();
 }
@@ -28,7 +28,7 @@ function registerEvent(eventType: string, eventName: string) {
 
 function registerAuxclickEvent() {
   if (Blazor) {
-    Blazor.registerCustomEventType("auxclick", {
+    Blazor.registerCustomEventType("masaauxclick", {
       browserEventName: "auxclick",
       createEventArgs: parseMouseEvent,
     });

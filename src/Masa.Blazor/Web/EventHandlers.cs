@@ -12,8 +12,8 @@
 [EventHandler("onexmouseenter", typeof(ExMouseEventArgs), true, true)]
 [EventHandler("onextouchstart", typeof(ExTouchEventArgs), true, true)]
 [EventHandler("onpastewithdata", typeof(PasteWithDataEventArgs), true, true)]
-[EventHandler("ontransitionend", typeof(TransitionEventArgs), true, true)]
-[EventHandler("onauxclick", typeof(MouseEventArgs), true, true)]
+[EventHandler("onmasatransitionend", typeof(TransitionEventArgs), true, true)]
+[EventHandler("onmasaauxclick", typeof(MouseEventArgs), true, true)]
 public static class EventHandlers
 {
 }
